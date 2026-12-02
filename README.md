@@ -1,2 +1,2 @@
-# Hamda-Labs.github.io
-Hamda Labs Homepage
+# AÇIK KAYNAK YAZILIM GELİŞTİRME DERS
+Dersin odev porijesi
