@@ -1,2 +1,2 @@
 # AÇIK KAYNAK YAZILIM GELİŞTİRME DERSI
-Dersin odev porijesi
+Dersin odev projesi
